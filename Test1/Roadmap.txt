@@ -1,0 +1,4 @@
+1) Scrivere programma in assembler che legge da un indirizzo in flash e lo mette in memoria
+2) Compilare il programma 
+3) Disassemblarlo per vedere le sezioni
+4) Vedere se serve script di linker
